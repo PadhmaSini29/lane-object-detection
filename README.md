@@ -2,7 +2,7 @@
 
 This project implements a robust **lane line detection** and **object detection** system using Python. It combines computer vision techniques for lane detection with a YOLOv5 deep learning model for real-time object recognition (vehicles, pedestrians, traffic signs, etc.).
 
-## 📦 Features
+## 📦 Features:
 
 - 🎯 Accurate lane line detection using color thresholding + perspective transforms
 - 🔍 Multiple object detection with YOLOv5
