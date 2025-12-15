@@ -11,7 +11,7 @@ This project implements a robust **lane line detection** and **object detection*
 - ⚡ FastAPI backend for model inference
 - 📊 Logs and displays detection stats
 
-## 🧠 Tech Stack
+## 🧠 Tech Stack:
 
 | Layer      | Tool / Framework         |
 |------------|--------------------------|
